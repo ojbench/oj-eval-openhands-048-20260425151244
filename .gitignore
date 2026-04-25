@@ -1,0 +1,8 @@
+# Compiled binaries
+tetris
+*.exe
+*.out
+*.o
+
+# Test outputs
+output*.txt
